@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUSHI</title>
+    <!-- icon -->
+    <link class="logo-web" rel="icon" type="image/png" sizes="32x32" href="asset/logo.png">
+
+    <!-- bootstrap css -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- my css -->
+    <link rel="stylesheet" href="my-style/style.css">
+
+</head>
+<body>
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container-fluid">
+            
+            <h1 class="logo">
+                <img src="asset/Sushi_japanese_food_restaurant_logo_design_inspiration_template-removebg-preview.png" alt="Sushi Icon" class="icon">
+                 
+            </h1>
+            
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Sushi</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="navbar-nav justify-content-center flex-grow-1 pe-3">
+
+                <li class="nav-item">
+                    <a class="nav-link mx-lg-2 active" aria-current="page" href="#">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link mx-lg-2" href="#">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link mx-lg-2" href="#">Menu</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link mx-lg-2" href="#">Testimoni</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link mx-lg-2" href="#">Contact</a>
+                </li>
+
+            </ul>
+            
+         </div>
+        </div>
+        <a href="#" class="login-button">Login</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+    </div>
+    </nav>
+    <!-- end navbar -->
+
+    <!-- Hero Section -->
+    <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+    <!-- Indicator -->
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+
+    <!-- Wrapper -->
+    <div class="carousel-inner">
+        <!-- Slide 1 -->
+        <div class="carousel-item active" data-bs-interval="3000">
+            <img src="asset/bg-1-3.png" class="d-block w-100" alt="bg-1">
+        <div class="carousel-caption d-none d-md-block">
+            <h5>Enjoy Delicious Japanese Foods 🍣</h5>
+            <p>Nikmati sushi autentik dengan bahan segar pilihan.</p>
+            <a href="#order" class="btn btn-danger">Order Now</a>
+
+            
+         </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item" data-bs-interval="3000">
+        <img src="asset/bg-2-2.png" class="d-block w-100" alt="bg-2">
+        <div class="carousel-caption d-none d-md-block">
+            <h5>Fresh Ingredients, Authentic Taste 🥢</h5>
+            <p>Setiap gigitan menghadirkan rasa Jepang sesungguhnya.</p>
+            <a href="#menu" class="btn btn-warning">See Menu</a>
+        </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item" data-bs-interval="3000">
+        <img src="asset/bg-3-2.png" class="d-block w-100" alt="bg-3">
+        <div class="carousel-caption d-none d-md-block">
+            <h5>Order Now, Taste the Happiness 😋</h5>
+            <p>Pesan sekarang dan rasakan kenikmatan setiap potongan.</p>
+            <a href="#contact" class="btn btn-success">Contact Us</a>
+        </div>
+        </div>
+    </div>
+
+    <!-- Controls -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+    </div>
+    <!-- end hero section -->
+
+
+    
+
+
+    <!--  menu  -->
+     <section class="menu-section">
+        <!-- Category Filter -->
+            <div class="categories">
+                <div class="cat active">All Menu</div>
+                <div class="cat ">Special Menu</div>
+               
+                
+            </div>
+
+        <!-- Menu List -->
+  
+        <div class="menu-list">
+
+
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="menu-item">
+                        <img src="asset/menu-1.jpeg" alt="Food">
+                    <div class="info">
+                        <h3>寿司握り (Nigiri Sushi)</h3>
+                        <p>Nasi dengan potongan ikan di atasnya</p>
+                    </div>
+                    <span class="price">$12</span>
+                    </div>
+                </div>
+            
+                <div class="col-md-6">
+                    <div class="menu-item">
+                    <img src="asset/menu-2.jpeg" alt="Food">
+                    <div class="info">
+                        <h3>巻き寿司 (Maki Sushi)</h3>
+                        <p>sushi gulung dengan nori</p>
+                    </div>
+                    <span class="price">$90</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="menu-item">
+                        <img src="asset/menu-3.jpeg" alt="Food">
+                    <div class="info">
+                        <h3>ラーメン (Ramen)</h3>
+                        <p>Mie kuah dengan kaldu khas</p>
+                    </div>
+                    <span class="price">$13</span>
+                    </div>
+                </div>
+            
+                <div class="col-md-6">
+                    <div class="menu-item">
+                    <img src="asset/menu-4.jpeg" alt="Food">
+                    <div class="info">
+                        <h3>焼きそば (Yakisoba)</h3>
+                        <p>Mie goreng ala Jepang</p>
+                    </div>
+                    <span class="price">$10</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="menu-item">
+                        <img src="asset/menu-5.jpeg" alt="Food">
+                    <div class="info">
+                        <h3>弁当 (Bento)</h3>
+                        <p>Nasi kotak dengan lauk lengkap</p>
+                    </div>
+                    <span class="price">$15</span>
+                    </div>
+                </div>
+            
+                <div class="col-md-6">
+                    <div class="menu-item">
+                    <img src="asset/menu-6.jpeg" alt="Food">
+                    <div class="info">
+                        <h3>照り焼き (Teriyaki) </h3>
+                        <p>Ayam/ikan/daging sapi dengan saus manis gurih</p>
+                    </div>
+                    <span class="price">$10</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="menu-item">
+                        <img src="asset/menu-7.jpeg" alt="Food">
+                    <div class="info">
+                        <h3>たい焼き (Taiyaki)</h3>
+                        <p>Kue berbentuk ikan isi manis</p>
+                    </div>
+                    <span class="price">$12</span>
+                    </div>
+                </div>
+            
+                <div class="col-md-6">
+                    <div class="menu-item">
+                    <img src="asset/menu-8.jpeg" alt="Food">
+                    <div class="info">
+                        <h3>抹茶ラテ (Matcha Latte)</h3>
+                        <p>Teh hijau bubuk premium dipadu susu segar, lembut dan menenangkan.</p>
+                    </div>
+                    <span class="price">$19</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end menu -->
+
+
+    <!-- testi -->
+    <section class="testimonials">
+        <div class="title">
+            <h2>Testimonials</h2>
+            <p>Apa kata pelanggan tentang Sushi House?</p>
+        </div>
+
+        <div class="testimonial-cards">
+            <div class="card">
+            <img src="asset/testi-1.jpeg" alt="John Kelly">
+            <p>
+                “Sushi di sini selalu segar, rasanya otentik dan tempatnya nyaman banget.”
+            </p>
+            <h4>Zoe Brown</h4>
+            </div>
+
+            <div class="card active">
+            <img src="asset/testi-2.jpeg" alt="Alice Hughes">
+            <p>
+                “Matcha latte favoritku! Selain itu, pelayanannya ramah dan cepat.”
+            </p>
+            <h4>Noah Wilson</h4>
+            </div>
+
+            <div class="card">
+            <img src="asset/testi-3.jpeg" alt="Michael Lee">
+            <p>
+                “Ramen dan sashimi di Sushi House tidak pernah mengecewakan, recommended!”
+            </p>
+            <h4>Ji-eun</h4>
+            </div>
+        </div>
+    </section>
+    <!-- end testi -->
+
+    
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+    }
+    #vision-mission .p-4 {
+      min-height: 350px; /* biar Visi & Misi seimbang tingginya */
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Section Visi Misi -->
+  <section id="vision-mission" class="py-5 bg-light">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold text-danger">Visi & Misi</h2>
+      </div>
+      <div class="row g-4">
+        <!-- Visi -->
+        <div class="col-md-6">
+          <div class="p-4 bg-white shadow rounded h-100">
+            <h4 class="fw-bold mb-3">🎯 Visi</h4>
+            <p>
+              Menjadi restoran Jepang terkemuka yang tidak hanya menghadirkan cita rasa autentik dari setiap hidangan, 
+              tetapi juga menciptakan pengalaman kuliner yang menyeluruh mulai dari kualitas bahan segar, teknik memasak 
+              tradisional yang dipadukan dengan inovasi modern, hingga pelayanan ramah dan suasana hangat yang membuat 
+              setiap pelanggan merasa seperti berada di Jepang. 
+            </p>
+          </div>
+        </div>
+        <!-- Misi -->
+        <div class="col-md-6">
+          <div class="p-4 bg-white shadow rounded h-100">
+            <h4 class="fw-bold mb-3">✅ Misi</h4>
+            <ul class="list-unstyled text-start">
+              <li>🍣 Menyajikan makanan berkualitas tinggi dengan bahan-bahan segar.</li>
+              <li>🍱 Menghadirkan pengalaman kuliner Jepang yang autentik.</li>
+              <li>🥢 Menciptakan suasana restoran yang nyaman, hangat, dan berbudaya.</li>
+              <li>🤝 Memberikan pelayanan terbaik dengan suasana hangat.</li>
+              <li>🌸 Terus berinovasi dalam menu sesuai tren modern.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+    <!-- contact -->
+    <!-- Contact Section -->
+       
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+                font-family: 'Segoe UI', sans-serif;
+            }
+
+            body {
+                background: #FFF5E6; /* Warna krem tradisional Jepang */
+                color: #333;
+            }
+
+            .contact-section {
+                max-width: 1200px;
+                margin: 50px auto;
+                padding: 40px;
+                position: relative;
+                border-radius: 10px;
+                overflow: hidden;
+            }
+
+            .contact-section::before {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background: rgba(255, 245, 230, 0.85); /* Overlay krem semi-transparan */
+                z-index: 1;
+            }
+
+            .container {
+                position: relative;
+                z-index: 2;
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 50px;
+                align-items: center;
+            }
+
+            /* Header Section */
+            .contact-header h2 {
+                font-size: 2.8rem;
+                color: #8B0000; /* Merah gelap Jepang */
+                margin-bottom: 15px;
+                font-weight: 300;
+                letter-spacing: 2px;
+            }
+
+            .contact-header h2::before {
+                content: 'お問い合わせ'; /* "Kontak" dalam Kanji */
+                display: block;
+                font-size: 1.2rem;
+                color: #333;
+                margin-bottom: 10px;
+                font-weight: 400;
+            }
+
+            .contact-header p {
+                color: #666;
+                line-height: 1.8;
+                margin-bottom: 30px;
+            }
+
+            /* Info Kontak */
+            .contact-info {
+                background: white;
+                padding: 30px;
+                border-radius: 8px;
+                box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            }
+
+            .info-item {
+                display: flex;
+                align-items: center;
+                margin-bottom: 20px;
+            }
+
+            .info-item i {
+                font-size: 1.4rem;
+                color: #8B0000;
+                margin-right: 15px;
+                width: 30px;
+            }
+
+            .info-item span {
+                color: #555;
+            }
+
+            /* Form Kontak */
+            .contact-form {
+                background: white;
+                padding: 40px;
+                border-radius: 8px;
+                box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            }
+
+            .form-group {
+                margin-bottom: 20px;
+            }
+
+            .form-group input,
+            .form-group textarea {
+                width: 100%;
+                padding: 12px 15px;
+                border: 1px solid #ddd;
+                border-radius: 5px;
+                font-size: 1rem;
+                transition: border 0.3s;
+            }
+
+            .form-group input:focus,
+            .form-group textarea:focus {
+                outline: none;
+                border-color: #8B0000;
+            }
+
+            .form-group textarea {
+                resize: vertical;
+                min-height: 120px;
+            }
+
+            .btn-submit {
+                background: #8B0000;
+                color: white;
+                padding: 12px 30px;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+                font-size: 1rem;
+                transition: background 0.3s;
+                display: inline-block;
+            }
+
+            .btn-submit:hover {
+                background: #A52A2A;
+            }
+
+            /* Aksen Jepang */
+            .japan-accent {
+                position: absolute;
+                top: 20px;
+                right: 20px;
+                font-size: 4rem;
+                color: rgba(139, 0, 0, 0.1);
+                z-index: 1;
+            }
+
+            /* Responsive */
+            @media (max-width: 768px) {
+                .container {
+                    grid-template-columns: 1fr;
+                    gap: 30px;
+                }
+                
+                .contact-header h2 {
+                    font-size: 2.2rem;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <section class="contact-section">
+            <div class="japan-accent">☯</div> <!-- Aksen Yin Yang -->
+            
+            <div class="container">
+                <!-- Info Kontak -->
+                <div class="contact-info">
+                    <div class="contact-header">
+                        <h2>Hubungi Kami</h2>
+                        <p>Kami siap membantu Anda. Silakan hubungi kami melalui informasi di bawah ini atau isi formulir kontak.</p>
+                    </div>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Jakarta, Indonesia</span>
+                    </div>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+81-3-1234-5678</span>
+                    </div>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>Fukurodining18@gmail.com</span>
+                    </div>
+                    
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <span>Senin - Jumat: 09.00 - 17.00 WIB</span>
+                    </div>
+                </div>
+                
+                <!-- Form Kontak -->
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <input type="text" placeholder="Nama Lengkap" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="text" placeholder="Subjek">
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea placeholder="Pesan Anda" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-submit">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </body>
+    </html>
+    <!-- end contact -->
+
+
+     
+
+    <!-- blog -->
+    <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Restoran Jepang</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #F5F5DC; /* Warna krem tradisional */
+            color: #333;
+            font-family: 'Noto Sans JP', sans-serif;
+            line-height: 1.6;
+        }
+
+        .blog-section {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        /* Header Section */
+        .blog-header {
+            text-align: center;
+            margin-bottom: 60px;
+            position: relative;
+        }
+
+        .blog-header h2 {
+            font-size: 2.8rem;
+            color: #8B0000; /* Merah gelap Jepang */
+            font-family: 'Noto Serif JP', serif;
+            font-weight: 700;
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .blog-header h2::before {
+            content: 'ブログ'; /* "Blog" dalam Kanji */
+            position: absolute;
+            top: -25px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 1rem;
+            color: #666;
+            font-weight: 400;
+            white-space: nowrap;
+        }
+
+        .blog-header p {
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+        }
+
+        .japan-accent {
+            position: absolute;
+            top: -10px;
+            right: 20%;
+            font-size: 3rem;
+            color: rgba(139, 0, 0, 0.1);
+        }
+
+        /* Grid Blog */
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        /* Kartu Blog */
+        .blog-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+        }
+
+        .blog-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        .blog-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            transition: transform 0.3s;
+        }
+
+        .blog-card:hover img {
+            transform: scale(1.05);
+        }
+
+        .blog-content {
+            padding: 25px;
+        }
+
+        .blog-meta {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+            font-size: 0.9rem;
+            color: #888;
+        }
+
+        .blog-meta i {
+            margin-right: 8px;
+            color: #8B0000;
+        }
+
+        .blog-meta span {
+            margin-right: 20px;
+        }
+
+        .blog-title {
+            font-size: 1.4rem;
+            font-family: 'Noto Serif JP', serif;
+            font-weight: 700;
+            margin-bottom: 15px;
+            color: #333;
+            line-height: 1.3;
+        }
+
+        .blog-excerpt {
+            color: #666;
+            margin-bottom: 20px;
+            line-height: 1.7;
+        }
+
+        .read-more {
+            display: inline-flex;
+            align-items: center;
+            color: #8B0000;
+            text-decoration: none;
+            font-weight: 500;
+            transition: margin-left 0.3s;
+        }
+
+        .read-more:hover {
+            margin-left: 5px;
+        }
+
+        .read-more i {
+            margin-left: 8px;
+            font-size: 0.9rem;
+        }
+
+        /* Kategori Badge */
+        .category-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: rgba(139, 0, 0, 0.9);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+
+        /* Tombol Lihat Semua */
+        .view-all {
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .btn-view-all {
+            background: transparent;
+            border: 2px solid #8B0000;
+            color: #8B0000;
+            padding: 12px 30px;
+            border-radius: 30px;
+            cursor: pointer;
+            font-size: 1rem;
+            font-weight: 500;
+            transition: all 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-view-all:hover {
+            background: #8B0000;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(139, 0, 0, 0.3);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .blog-header h2 {
+                font-size: 2.2rem;
+            }
+            
+            .blog-grid {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+            
+            .japan-accent {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="blog-section">
+        <div class="blog-header">
+            
+            <h2>Cerita Kuliner Kami</h2>
+            <p>Jelajahi artikel tentang resep autentik, filosofi masakan Jepang, dan cerita di balik setiap hidangan</p>
+        </div>
+
+        <div class="blog-grid">
+            <!-- Artikel 1 -->
+            <article class="blog-card">
+                <div class="category-badge">Resep</div>
+                <img src="https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Sushi">
+                <div class="blog-content">
+                    <div class="blog-meta">
+                        <span><i></i>15 Mei 2023 - 5 min</span>
+                        
+                        
+                    </div>
+                    <h3 class="blog-title">Seni Membuat Sushi Nigiri yang Sempurna</h3>
+                    <p class="blog-excerpt">Pelajari teknik tradisional dalam membuat sushi nigiri dari chef kami dengan 20 tahun pengalaman di Tokyo.</p>
+                    <a href="#" class="read-more">Baca Selengkapnya <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <!-- Artikel 2 -->
+            <article class="blog-card">
+                <div class="category-badge">Budaya</div>
+                <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Ramen">
+                <div class="blog-content">
+                    <div class="blog-meta">
+                        <span><i></i>15 Mei 2023  -  5 min</span>
+                    </div>
+                    <h3 class="blog-title">Filosofi Dalam Semangkuk Ramen</h3>
+                    <p class="blog-excerpt">Mengenal makna di balik setiap bahan dan teknik pembuatan ramen yang mencerminkan budaya Jepang.</p>
+                    <a href="#" class="read-more">Baca Selengkapnya <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <!-- Artikel 3 -->
+            <article class="blog-card">
+                <div class="category-badge">Cerita</div>
+                <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Wagyu">
+                <div class="blog-content">
+                    <div class="blog-meta">
+                        <span><i></i>15 Mei 2023  -  5 min</span>
+                    </div>
+                    <h3 class="blog-title">Perjalanan Daging Wagyu dari Jepang ke Meja Anda</h3>
+                    <p class="blog-excerpt">Kisah eksklusif tentang proses pemilihan, pengiriman, dan penyajian daging wagyu grade tertinggi.</p>
+                    <a href="#" class="read-more">Baca Selengkapnya <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </article>
+        </div>
+
+        <div class="view-all">
+            <a href="#" class="btn-view-all">Lihat Semua Artikel</a>
+        </div>
+    </section>
+</body>
+</html>
+
+
+
+       
+
+
+
+
+    <!-- footer -->
+    <footer class="footer">
+            <div class="container">
+                <div class="footer-about">
+                    <h2>Sushi House</h2>
+                    <p>Menghadirkan pengalaman kuliner Jepang autentik dengan bahan segar pilihan sejak 2010.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Menu Cepat</h3>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Menu</a></li>
+                        <li><a href="#">Promo</a></li>
+                        <li><a href="#">Reservasi</a></li>
+                        <li><a href="#">Kontak</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-menu">
+                <h3>Hidangan Populer</h3>
+                    <ul>
+                        <li><a href="#">Nigiri</a></li>
+                        <li><a href="#">Ramen</a></li>
+                        <li><a href="#">Tempura</a></li>
+                        <li><a href="#">Sashimi</a></li>
+                        <li><a href="#">Matcha Latte</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h3>Hubungi Kami</h3>
+                    <p>📍 Jl. Sakura No. 15, Jakarta</p>
+                    <p>📞 (021) 1234-5678</p>
+                    <p>✉️ info@sushihouse.id</p>
+                    <p>🕐 Setiap Hari: 10:00 - 22:00</p>
+                </div>
+            </div>
+        <div class="copyright">
+            <p>© 2025 Sushi House. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <!-- end footer -->
+
+
+
+
+    <!-- bootsstrap js -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>
